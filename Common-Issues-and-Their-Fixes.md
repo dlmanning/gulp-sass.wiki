@@ -1,4 +1,4 @@
-There are a few common issues we've seen that are hard to track down/debug. Here are the solutions to those problems.
+There are a few common issues we've seen that are hard to track down/debug. Here are the solutions to those problems. Before trying any of these, please make sure you have [Updated to the Latest Version of Gulp Sass](https://github.com/dlmanning/gulp-sass/wiki/Update-to-the-latest-Gulp-Sass).
 
 ## Gulp Watch Stops Working On An Error
 
