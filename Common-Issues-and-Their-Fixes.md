@@ -4,7 +4,7 @@ There are a few common issues we've seen that are hard to track down/debug. Here
 
 **Problem**: When using Gulp Sass's new `.on('error', sass.logError)` error handling, especially when using it in conjunction with `gulp.watch`, if an error occurs, any attempt to recompile Sass will not work.
 
-**Solution**: Take a very close look at the [Basic Usage](https://github.com/dlmanning/gulp-sass#basic-usage) example and note that the Gulp task stream _is not returned_ in the function. Removing the `return` from the Gulp stream will fix the issue. Alternatively, [Gulp Plumber](https://www.npmjs.com/package/gulp-plumber) can be utilized in conjunction with `return`-ing the Gulp stream.
+**Solution**: This was fixed in [version 2.0.2](https://github.com/dlmanning/gulp-sass/releases/tag/v2.0.2). Make sure you're running the latest version of Gulp Sass.
 
 **Related Issues**: [#90](https://github.com/dlmanning/gulp-sass/issues/90) [#90 (comment)](https://github.com/dlmanning/gulp-sass/issues/90#issuecomment-89066953) [#90 (comment)](https://github.com/dlmanning/gulp-sass/issues/90#issuecomment-100021202)
 
