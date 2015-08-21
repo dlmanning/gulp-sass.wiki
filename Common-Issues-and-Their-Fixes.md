@@ -6,7 +6,7 @@ There are a few common issues we've seen that are hard to track down/debug. Here
 
 **Solution**: This was fixed in [version 2.0.2](https://github.com/dlmanning/gulp-sass/releases/tag/v2.0.2). Make sure you're running the latest version of Gulp Sass.
 
-**Related Issues**: [#90](https://github.com/dlmanning/gulp-sass/issues/90) [#90 (comment)](https://github.com/dlmanning/gulp-sass/issues/90#issuecomment-89066953) [#90 (comment)](https://github.com/dlmanning/gulp-sass/issues/90#issuecomment-100021202)
+**Related Issue**: [#293](https://github.com/dlmanning/gulp-sass/pull/293)
 
 ## Partials Sporadically Not Found
 
