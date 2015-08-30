@@ -1,5 +1,13 @@
 There are a few common issues we've seen that are hard to track down/debug. Here are the solutions to those problems. Before trying any of these, please make sure you have [Updated to the Latest Version of Gulp Sass](https://github.com/dlmanning/gulp-sass/wiki/Update-to-the-latest-Gulp-Sass).
 
+## Node Sass Version Not Up To Date
+
+**Problem**: The current version of Node Sass installed doesn't match the latest released version [on NPM](https://www.npmjs.com/package/node-sass).
+
+**Solution**: Gulp Sass will install whatever the _latest released version_ of Node Sass is at the time of install. If Gulp Sass is already installed, simply remove `gulp-sass` from the `node_modules` folder and re-install Gulp Sass.
+
+Alternate versions of Node Sass that are not installed with Gulp Sass may be used by setting the [`compiler` option](https://github.com/dlmanning/gulp-sass/blob/master/index.js#L163) of Gulp Sass to the require of `node-sass` that is wanted.
+
 ## Gulp Watch Stops Working On An Error
 
 **Problem**: When using Gulp Sass's new `.on('error', sass.logError)` error handling, especially when using it in conjunction with `gulp.watch`, if an error occurs, any attempt to recompile Sass will not work.
