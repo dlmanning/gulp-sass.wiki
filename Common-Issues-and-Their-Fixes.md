@@ -6,7 +6,7 @@ There are a few common issues we've seen that are hard to track down/debug. Here
 
 **Solution**: Gulp Sass will install whatever the _latest released version_ of Node Sass is at the time of install. If Gulp Sass is already installed, simply remove `gulp-sass` from the `node_modules` folder and re-install Gulp Sass.
 
-Alternate versions of Node Sass that are not installed with Gulp Sass may be used by setting the [`compiler` option](https://github.com/dlmanning/gulp-sass/blob/master/index.js#L163) of Gulp Sass to the require of `node-sass` that is wanted.
+Alternate versions of Node Sass that are not installed with Gulp Sass may be used by setting the [`compiler` option](https://github.com/dlmanning/gulp-sass/blob/master/index.js#L187) of Gulp Sass to the require of `node-sass` that is wanted.
 
 ## Gulp Watch Stops Working On An Error
 
