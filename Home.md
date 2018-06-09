@@ -3,6 +3,7 @@
 * [Update to the latest Gulp Sass](https://github.com/dlmanning/gulp-sass/wiki/Update-to-the-latest-Gulp-Sass)
 
 ## Related Projects
-* [LibSass](http://sass-lang.com/libsass)
-* [node-sass](https://www.npmjs.com/package/node-sass)
+* [LibSass](https://github.com/sass/libsass)
+* [node-sass](https://github.com/sass/node-sass)
 * [Node Sass on Twitter](https://twitter.com/nodesass)
+* [Sass](https://github.com/sass/sass)
